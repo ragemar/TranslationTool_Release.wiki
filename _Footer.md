@@ -1,1 +1,1 @@
-oOoOoOoOoOoOoOoOoOoOoOoOoOoOoOoOoOoOoOoOoOoOoOoOoOoO
+Custom footer that is shown on all pages :octocat: 
